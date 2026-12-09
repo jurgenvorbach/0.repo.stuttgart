@@ -29,16 +29,21 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 ### }
 
+
+
 ## class Limbaecher : public Stuttgarter : protected OfItsOwn
 ### {
+### public:
+    Batterie getBatterie();
 ### }
 
 ## implementation ===== ===== ===== ===== ===== =====
 
 ### Stuttgart 
+
+<code>
 std::ostream& 
-Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt);
-<code> 
+Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt){
     stream << “
 </code>
 <table>
@@ -54,9 +59,14 @@ Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt);
 </table>
 <code>
   ;
+}
 </code>
 
 ### limbaecher =====
+<code>
+Batterie Limbaecher::getBatterie(){
+    return 
+</code>
 <table>
   <tr>
 <td colspan=“2“>
@@ -64,7 +74,9 @@ Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt);
 </td>
 </tr>
 </table>
-
+<code>    
+}
+</code>
 
 
 ## // EOF
