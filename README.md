@@ -10,28 +10,35 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 ### public:
 * ~Stuttgart(){}
+
+* friend std::ostream& operator<< (std::ostream& stream, const Stuttgart& stadt);
 ### protected:
 
 ### private:
 
+
+
 ## }
-## cout << “
 
+## implementation 
 
+std::ostream& 
+Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt);
+<code> 
+    stream << “
+</code>
 <table>
   <tr>
 <tdcolspan=“2“>
-  <img src="000.images/IMG_7846.jpeg" alt="image"/>
-</td>
+  <img src="000.images/IMG_7846.jpeg" alt="image"/></td>
 </tr><tr>
 <td>
-  <img src="000.images/IMG_7848.jpeg" alt="image"/>
-</td>
+  <img src="000.images/IMG_7848.jpeg" alt="image"/></td>
 <td>
-  <img src="000.images/IMG_7849.jpeg" alt="image"/>
-</td>
-
+  <img src="000.images/IMG_7849.jpeg" alt="image"/></td>
 </tr>
 </table>
-
-## “;
+<code>
+  ;
+</code>
+## // EOF
