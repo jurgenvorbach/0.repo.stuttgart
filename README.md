@@ -10,3 +10,22 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 ## ..
 
 ## . .. 
+
+
+<table>
+  <tr>
+    
+<tdcolspan=“2“>
+  <img src="000.images/IMG_7846.jpeg" alt="image"/>
+</td>
+</tr><tr>
+<td>
+  <img src="000.images/IMG_7848.jpeg" alt="image"/>
+</td>
+<td>
+  <img src="000.images/IMG_7849.jpeg" alt="image"/>
+</td>
+
+
+  </tr>
+</table>
