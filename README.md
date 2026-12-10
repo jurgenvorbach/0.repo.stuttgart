@@ -22,20 +22,29 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 ### private:
 
-### }
+### } // Stuttgart 
+
+* description class Stuttgart 
 
 ## class Stuttgarter : protected Stuttgart
 ### {
 
-### }
+### protected:
 
+### public:
 
+### } // Stuttgarter
+
+* description class Stuttgarter 
 
 ## class Limbaecher : public Stuttgarter , protected OfItsOwn
 ### {
+### protected:
 ### public:
     Batterie getBatterie();
-### }
+### } // Limbaecher
+
+* description class Limbaecher
 
 ## implementation ===== ===== ===== ===== ===== =====
 
@@ -49,16 +58,19 @@ Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt){
 <table>
   <tr>
 <tdcolspan=“2“>
-  <img src="000.images/IMG_7846.jpeg" alt="image"/></td>
+  <img src="000.images/IMG_7846.jpeg" alt="image"/>
+</td>
 </tr><tr>
 <td>
-  <img src="000.images/IMG_7848.jpeg" alt="image"/></td>
+  <img src="000.images/IMG_7848.jpeg" alt="image"/>
+</td>
 <td>
-  <img src="000.images/IMG_7849.jpeg" alt="image"/></td>
-</tr
+  <img src="000.images/IMG_7849.jpeg" alt="image"/>
+</td>
+</tr>
 </table>
-<code>
-  ;
+<code> “;
+  return stream;
 }
 </code>
 
