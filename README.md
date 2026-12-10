@@ -31,7 +31,7 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 
 
-## class Limbaecher : public Stuttgarter : protected OfItsOwn
+## class Limbaecher : public Stuttgarter , protected OfItsOwn
 ### {
 ### public:
     Batterie getBatterie();
@@ -44,7 +44,7 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 <code>
 std::ostream& 
 Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt){
-    stream << “
+   return stream << “
 </code>
 <table>
   <tr>
@@ -55,7 +55,7 @@ Stuttgart::operator<< (std::ostream& stream, const Stuttgart& stadt){
   <img src="000.images/IMG_7848.jpeg" alt="image"/></td>
 <td>
   <img src="000.images/IMG_7849.jpeg" alt="image"/></td>
-</tr>
+</tr
 </table>
 <code>
   ;
