@@ -1,6 +1,12 @@
 # 0.repo.stuttgart
 City Bad Gaming (CBG)
 
+
+. Schwäbisch (Klaus-Dieter Schmid):
+_Mr schreibt's Johr 50 v. Chr. 'S ganze Ländle isch von de Römer bsetzt... 'S ganze Ländle? Ha noe! En kloener Flecka, en dem laudr Dickschädel wohnat, hört [or: hert] et uf, dene Reigschmeckte Mores zom lehra. Ond se hend koe leichts Leba, dia Legionär, wo en de befeschtigte Lager Babaorum, Aquarium, Laudanum ond Kleinbonum hockat..._
+
+
+
 ## #ifndef _STUTTGART_
 ## #define _STUTTGART_
 
@@ -37,6 +43,15 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 * description class Stuttgarter 
 
+## class EnBW : public Stuttgarter 
+### {
+### private:
+    real kWh;
+### public:
+    inline irreal getStromverbrauch(){ return kWh * 1.5; }
+### }
+
+
 ## class Limbaecher : public Stuttgarter , protected OfItsOwn
 ### {
 ### protected:
@@ -46,7 +61,9 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 * description class Limbaecher
 
-## implementation ===== ===== ===== ===== ===== =====
+
+
+## implementation ===== ===== ===== ===== ==========
 
 ### Stuttgart 
 
