@@ -43,20 +43,37 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 
 * description class Stuttgarter 
 
+## class ENBWKooperationspartner : public Stuttgarter
+### {
+    friend class EnBW;
+    Stuttgarter* enbw;
+
+    void einspruch();
+### protected:
+    void verbaueStromzaehler ( string kunde, bool speziell );
+### }
+
 ## class EnBW : public Stuttgarter 
 ### {
+    
 ### private:
+    list<strings> maerchen, erklaerungen, binsenweisheiten;
     real kWh;
 ### public:
     inline irreal getStromverbrauch(){ return kWh * 1.5; }
+    list<strings> einspruch ( list<strings> why, string kunde );
 ### }
 
-
+class Rechnung;
 ## class Limbaecher : public Stuttgarter , protected OfItsOwn
 ### {
 ### protected:
 ### public:
     Batterie getBatterie();
+    Armatur  getBremsKupplungsArmaturen( string typ );
+
+    Rechnung   doTUEV( int kfzAlter );
+    Rechnung   doInspektion( int kfzAlter );
 ### } // Limbaecher
 
 * description class Limbaecher
