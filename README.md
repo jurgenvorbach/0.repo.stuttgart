@@ -6,6 +6,7 @@ City Bad Gaming (CBG)
 _Mr schreibt's Johr 50 v. Chr. 'S ganze Ländle isch von de Römer bsetzt... 'S ganze Ländle? Ha noe! En kloener Flecka, en dem laudr Dickschädel wohnat, hört [or: hert] et uf, dene Reigschmeckte Mores zom lehra. Ond se hend koe leichts Leba, dia Legionär, wo en de befeschtigte Lager Babaorum, Aquarium, Laudanum ond Kleinbonum hockat..._
 
 
+= == === ===== ===== [Er zeigte zu jeder Zeit vollsten Einsatz](https://m.youtube.com/watch?v=tiW0RGGMWZs&pp=ygUTRGV1dHNjaGxhbmQgaW0gc3VmZg%3D%3D)) ===== ===== === == =
 
 ## #ifndef _STUTTGART_
 ## #define _STUTTGART_
@@ -51,7 +52,7 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
     void einspruch();
 ### protected:
     void verbaueStromzaehler ( string kunde, bool speziell );
-### }
+### } // EnBWKoop..
 
 ## class EnBW : public Stuttgarter 
 ### {
@@ -62,7 +63,7 @@ Den Menschen in Stuttgart wird nachgesagt, kunstsinnig und genießerisch zu sein
 ### public:
     inline irreal getStromverbrauch(){ return kWh * 1.5; }
     list<strings> einspruch ( list<strings> why, string kunde );
-### }
+### } // EnBW
 
 class Rechnung;
 ## class Limbaecher : public Stuttgarter , protected OfItsOwn
